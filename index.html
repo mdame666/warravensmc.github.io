@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>War Ravens MC</title>
+  <meta name="description" content="War Ravens Motorcycle Club — Nordic-heritage brotherhood of riders dedicated to honor, loyalty, and community." />
+  <style>
+    :root{
+      --bg: #0f0f14;           /* near-black */
+      --panel: #161622;        /* panel surface */
+      --ink: #e9e9f2;          /* light ink */
+      --muted: #b9b9c8;
+      --purple: #7b5cff;       /* War Ravens purple */
+      --silver: #cfd6e6;       /* silver */
+      --accent: #a888ff;
+      --shadow: 0 10px 30px rgba(0,0,0,.5);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; background:linear-gradient(180deg, #0c0c11, #12121a 40%, #0c0c11); color:var(--ink); font: 16px/1.6 system-ui, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, sans-serif;}
+    a{color:var(--silver)} a:hover{color:var(--accent)}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    header{
+      position:sticky; top:0; z-index:10; backdrop-filter:saturate(180%) blur(8px);
+      background:rgba(15,15,20,.65); border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none}
+    .brand .mark{width:38px; height:38px; border-radius:50%; background: radial-gradient(65% 65% at 50% 35%, var(--purple), #5a3fd4 60%, #352285 100%); box-shadow: inset 0 0 0 2px rgba(255,255,255,.08), var(--shadow); position:relative}
+    /* simple raven wing glyph using CSS */
+    .mark::before, .mark::after{content:""; position:absolute; inset:auto; left:8px; top:10px; width:22px; height:10px; border-radius:10px 10px 2px 10px; transform-origin:left center; background:linear-gradient(90deg, rgba(255,255,255,.25), rgba(255,255,255,0));}
+    .mark::after{top:18px; transform:rotate(-8deg)}
+    .brand h1{margin:0; font-size:18px; letter-spacing:.1em; text-transform:uppercase; color:var(--silver)}
+    .menu a{margin-left:18px; text-decoration:none; color:var(--muted); font-weight:600}
+    .menu a:hover{color:var(--ink)}
+
+    .hero{position:relative; overflow:hidden;}
+    .hero .wrap{padding:80px 0 60px; display:grid; gap:18px; grid-template-columns:1.2fr .8fr; align-items:center}
+    .hero h2{font-size:44px; line-height:1.1; margin:0; letter-spacing:.02em}
+    .hero p{color:var(--muted); margin:8px 0 0}
+    .cta{display:flex; gap:12px; margin-top:18px}
+    .btn{appearance:none; border:0; padding:12px 16px; border-radius:14px; font-weight:700; cursor:pointer; text-decoration:none;}
+    .btn.primary{background: linear-gradient(135deg, var(--purple), #4f36c9); color:white; box-shadow: var(--shadow)}
+    .btn.ghost{background:transparent; color:var(--silver); border:1px solid rgba(255,255,255,.15)}
+
+    .card{background:linear-gradient(180deg, rgba(123,92,255,.06), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.08); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px}
+    section{padding:54px 0}
+    h3{margin:0 0 12px; font-size:26px; color:var(--silver)}
+
+    .grid{display:grid; gap:18px; grid-template-columns:repeat(3, 1fr)}
+    .grid.two{grid-template-columns:repeat(2, 1fr)}
+    .grid.one{grid-template-columns:1fr}
+
+    .list{margin:0; padding-left:18px; color:var(--muted)}
+
+    .downloads a{display:inline-block; margin:6px 10px 0 0}
+
+    .badge{display:inline-flex; align-items:center; gap:8px; font-size:12px; padding:6px 10px; border:1px solid rgba(255,255,255,.15); border-radius:999px; color:var(--silver); background:rgba(123,92,255,.08)}
+
+    footer{padding:36px 0; border-top:1px solid rgba(255,255,255,.08); color:var(--muted); font-size:14px}
+
+    /* responsive */
+    @media (max-width: 900px){ .hero .wrap{grid-template-columns:1fr} .grid{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="mark" aria-hidden="true"></div>
+        <h1>War Ravens MC</h1>
+      </a>
+      <nav class="menu">
+        <a href="#mission">Mission</a>
+        <a href="#bylaws">By‑Laws</a>
+        <a href="#membership">Membership</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge">Nordic Heritage • Purple & Silver • Brotherhood</span>
+          <h2>Brothers and sisters of the road—
+            forged in honor, guided by the Old Ways.
+          </h2>
+          <p>The War Ravens Motorcycle Club is a Nordic‑heritage brotherhood of riders committed to courage, truth, and loyalty—on the road and in our communities.</p>
+          <div class="cta">
+            <a class="btn primary" href="#membership">Prospect & Join</a>
+            <a class="btn ghost" href="#downloads">View Charter</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>What we stand for</h3>
+          <p class="muted">Nine Noble Virtues • Respect for the patch • Service to community • Safe, disciplined riding.</p>
+          <ul class="list">
+            <li>Courage • Truth • Honor • Fidelity</li>
+            <li>Discipline • Hospitality • Industriousness</li>
+            <li>Self‑Reliance • Perseverance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission">
+      <div class="container grid two">
+        <div class="card">
+          <h3>Mission</h3>
+          <p>We ride with pride, defend our freedom, and uphold the traditions of the motorcycle community while honoring Odin’s ravens—Huginn and Muninn. We support one another, serve our communities, and keep the warrior spirit alive.</p>
+        </div>
+        <div class="card">
+          <h3>Symbols & Colors</h3>
+          <p>Colors: <strong>purple</strong> & <strong>silver</strong>. Emblem: the twin ravens of the Allfather—wisdom (thought) and memory. The patch is sacred, earned, and protected.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="bylaws">
+      <div class="container grid three">
+        <div class="card">
+          <h3>Leadership</h3>
+          <p>The Thing (Council) guides the Club: Jarl (President), Hersir (Vice President), Shieldwarden (Sergeant‑at‑Arms), Skald (Secretary), Coinkeeper (Treasurer), Pathfinder (Road Captain).</p>
+        </div>
+        <div class="card">
+          <h3>Conduct</h3>
+          <p>Members live the Code and the Nine Virtues. No betrayal, no cowardice, no dishonor. Disputes are handled by the Shieldwarden and the Thing.</p>
+        </div>
+        <div class="card">
+          <h3>Rituals</h3>
+          <p>Patching under firelight, annual Odin’s Run, Yule oath renewal, and Ride to Valhalla memorial rites for fallen brothers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="membership">
+      <div class="container grid two">
+        <div class="card">
+          <h3>Become a Prospect</h3>
+          <p>Prospecting is a rite of passage. Earn your wings by living the Code, supporting your brothers, and riding with discipline.</p>
+          <ul class="list">
+            <li>Legal riding age & valid endorsement</li>
+            <li>Roadworthy bike (≥ 750cc)</li>
+            <li>Commitment to service & attendance</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Contact & Meetings</h3>
+          <p>Interested in attending a public ride‑in or meeting the Chapter?</p>
+          <p><strong>Email:</strong> <a href="mailto:contact@warravensmc.example">contact@warravensmc.example</a></p>
+          <p><strong>Location:</strong> Billings, Montana (regional chapters welcome)</p>
+        </div>
+      </div></section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="container">
+        <div class="card">
+          <h3>Gallery</h3>
+          <p class="muted">Patches, runs, and brotherhood. Replace placeholder images with your own.</p>
+          <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card" style="padding:10px"><img alt="Patch" src="https://picsum.photos/seed/raven1/400/260" style="width:100%;border-radius:12px"/></div>
+            <div class="card" style="padding:10px"><img alt="Ride" src="https://picsum.photos/seed/raven2/400/260" style="width:100%;border-radius:12px"/></div>
+            <div class="card" style="padding:10px"><img alt="Thing" src="https://picsum.photos/seed/raven3/400/260" style="width:100%;border-radius:12px"/></div>
+            <div class="card" style="padding:10px"><img alt="Run" src="https://picsum.photos/seed/raven4/400/260" style="width:100%;border-radius:12px"/></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER FINDER -->
+    <section id="chapters">
+      <div class="container">
+        <div class="card">
+          <h3>Chapters</h3>
+          <p class="muted">Find a chapter near you. (Sample data — edit below.)</p>
+          <div class="grid two" style="align-items:start">
+            <div>
+              <label for="chapterSearch" style="display:block;margin-bottom:8px;color:var(--muted)">Search by city/state</label>
+              <input id="chapterSearch" placeholder="e.g., Billings, MT" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:var(--ink)"/>
+              <ul id="chapterList" class="list" style="margin-top:14px"></ul>
+            </div>
+            <div class="card" style="min-height:220px">
+              <p style="margin:0">Primary Hall: <strong>Billings, Montana</strong></p>
+              <p style="margin:6px 0 0">More chapters coming soon. Interested in starting one? <a href="#contact">Contact us</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads">
+      <div class="container">
+        <div class="card">
+          <h3>Downloads & Documents</h3>
+          <p class="muted">These links work here for review; replace with your hosted files when you publish.</p>
+          <div class="downloads">
+            <a class="btn ghost" href="sandbox:/mnt/data/War_Ravens_MC_Charter.pdf">Charter & By‑Laws (PDF)</a>
+            <a class="btn ghost" href="sandbox:/mnt/data/War_Ravens_MC_Prospect_Guide.pdf">Prospect Guide (PDF)</a>
+            <a class="btn ghost" href="sandbox:/mnt/data/War_Ravens_MC_Full_Patch_Oath.pdf">Full Patch Oath (PDF)</a>
+            <a class="btn ghost" href="#">Articles of Agreement (DOCX)</a>
+          </div>
+          <p style="margin-top:10px; color:var(--muted); font-size:14px">Tip: host the files on GitHub, Google Drive, or your site and update the links.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" style="padding:54px 0">
+    <div class="container">
+      <div class="card">
+        <h3>Contact the War Ravens MC</h3>
+        <p class="muted">Send a message to the Council. For press or charity events, include dates and details.</p>
+        <form id="contactForm" class="grid two" onsubmit="return submitForm(event)">
+          <div>
+            <label>Name</label>
+            <input name="name" required placeholder="Your name" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:var(--ink)"/>
+          </div>
+          <div>
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="you@example.com" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:var(--ink)"/>
+          </div>
+          <div class="grid one">
+            <label>Message</label>
+            <textarea name="message" required rows="5" placeholder="How can we help?" style="width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:var(--ink)"></textarea>
+          </div>
+          <div>
+            <button class="btn primary" type="submit">Send Message</button>
+            <span id="formNote" style="margin-left:10px;color:var(--muted)"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="grid two">
+        <div>
+          <strong>War Ravens Motorcycle Club</strong><br />
+          Billings, Montana • United States
+          <div style="margin-top:8px"><a href="mailto:contact@warravensmc.example">contact@warravensmc.example</a></div>
+        </div>
+        <div>
+          <div>© <span id="y"></span> War Ravens MC • All rights reserved.</div>
+          <div style="margin-top:6px; font-size:13px; color:var(--muted)">This is a community social organization (nonprofit, no capital stock). Ride safe. Respect the patch.</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // Set year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Chapter data (edit/expand as needed)
+    const chapters = [
+      { name: 'Billings Hall', city: 'Billings', state: 'MT', contact: 'contact@warravensmc.example' },
+      { name: 'High Plains Crew', city: 'Miles City', state: 'MT', contact: 'contact@warravensmc.example' },
+      { name: 'Yellowstone Run', city: 'Bozeman', state: 'MT', contact: 'contact@warravensmc.example' }
+    ];
+
+    const listEl = document.getElementById('chapterList');
+    const searchEl = document.getElementById('chapterSearch');
+
+    function renderChapters(items){
+      if(!listEl) return;
+      listEl.innerHTML = items.map(c => `<li><strong>${c.name}</strong> — ${c.city}, ${c.state} · <a href=\"mailto:${'${c.contact}'}\">${'${c.contact}'}</a></li>`).join('') || '<li>No results.</li>';
+    }
+    renderChapters(chapters);
+
+    searchEl && searchEl.addEventListener('input', () => {
+      const q = searchEl.value.trim().toLowerCase();
+      renderChapters(chapters.filter(c => `${'${c.name}'} ${'${c.city}'} ${'${c.state}'}`.toLowerCase().includes(q)));
+    });
+
+    // Contact form (uses mailto by default). Swap target with Formspree or Netlify Forms later.
+    function submitForm(e){
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const name = data.get('name');
+      const email = data.get('email');
+      const message = data.get('message');
+      const body = encodeURIComponent(`Name: ${'${name}'}
+Email: ${'${email}'}
+
+${'${message}'}`);
+      window.location.href = `mailto:contact@warravensmc.example?subject=War Ravens MC Inquiry&body=${'${body}'}`;
+      const note = document.getElementById('formNote');
+      if(note){ note.textContent = "Opening your email app… If it doesn't open, email us directly."; }
+      return false;
+    }
+    window.submitForm = submitForm;
+  </script>
+</body>
+</html>
